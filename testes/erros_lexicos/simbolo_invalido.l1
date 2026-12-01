@@ -1,0 +1,4 @@
+program exemplo;
+begin
+  contador := @
+end.

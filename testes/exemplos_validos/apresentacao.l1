@@ -1,0 +1,31 @@
+{ Programa completo para demonstração }
+program apresentacao;
+var
+  contador, limite: int;
+  ativo: bool;
+
+function soma(primeiro: int, segundo: int): int
+begin
+  return primeiro + segundo * 2
+end;
+
+procedure mostra(valor: int)
+begin
+  print(valor)
+end;
+
+begin
+  contador := 0;
+  limite := 10;
+  ativo := true;
+  while contador < limite do begin
+    print(contador);
+    if contador == 5 then
+      continue
+    else
+      contador := contador + 1;
+    if contador > 8 then break
+  end;
+  mostra(soma(contador, 1));
+  print("fim")
+end.
